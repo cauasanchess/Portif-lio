@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: url("a_tropa.jpg");
+    background-size: cover;
+    background-position: center;
+    background-color: #f4f4f9;
+    min-height: 100vh;
+    color: #222;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+    z-index: -1;
+}
+
+header {
+    background-color: rgba(32, 35, 42, 0.88);
+    padding: 16px 24px;
+}
+
+.navbar {
+    max-width: 1080px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.gif img {
+    display: block;
+    width: 40px;
+    height: auto;
+}
+
+.sol img {
+    display: block;
+    width: 50px;
+    height: auto;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+}
+
+.nav-list li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.nav-list li a:hover {
+    color: #141212;
+}
+
+main {
+    padding: 40px 24px;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.45);
+    min-height: 100vh;
+}
+
+section h1 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(280px, 1fr));
+    gap: 26px;
+    margin: 0 auto;
+    max-width: 1200px;
+    padding-bottom: 40px;
+}
+
+.project-card {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 6px;
+    padding: 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+.project-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.project-card-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-transform: capitalize;
+}
+
+.project-card-button {
+    display: inline-block;
+    padding: 14px 20px;
+    width: 100%;
+    text-align: center;
+    background-color: #f1eded;
+    color: #000;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 700;
+    transition: filter 0.2s ease;
+}
+
+.project-card-button:hover {
+    filter: brightness(0.9);
+}
+
+@media (max-width: 900px) {
+    .cards-grid {
+        grid-template-columns: repeat(2, minmax(220px, 1fr));
+    }
+}
+
+@media (max-width: 760px) {
+    .cards-grid {
+        grid-template-columns: 1fr;
+        max-width: 420px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .nav-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+}
